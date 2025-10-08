@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Offers & Events - Marjani Mall</title>
+    <link rel='icon' type='image/png' href='./src/assets/logo.png'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gradient-to-br from-purple-50 via-white to-pink-50">
+    <!-- Navbar -->
+    <nav id="navbar"
+        class="max-w-6xl fixed lg:top-4 lg:rounded-lg rounded-b-lg right-0 left-0 z-50 mx-auto bg-base backdrop-blur-md flex justify-between items-center shadow-lg lg:border border-white/30 h-20 overflow-hidden">
+    </nav>
+
+    <!-- Navbar Modal -->
+    <div id="navbar-modal"
+        class="bg-[#201c25] fixed top-[-100vh] left-0 right-0 z-50 h-screen w-screen overflow-hidden overflow-y-auto flex justify-center items-center transition-all duration-500 ease-in-out">
+    </div>
+
+    <main class="overflow-hidden">
+
+        <!-- Hero Section -->
+        <header class="h-[90vh] w-screen relative">
+            <img src="./src/assets/shops/heroimage.jpg" alt="Hero image"
+                class="h-full w-full object-cover object-center brightness-50">
+            <div
+                class="absolute h-full inset-0 flex flex-col justify-center items-center container mx-auto text-center text-white gap-4 px-4">
+                <div class="flex gap-4 mb-4">
+                    <i class="fas fa-tag text-5xl lg:text-7xl animate-pulse"></i>
+                </div>
+
+                <h1 class="text-4xl lg:text-6xl font-bold capitalize">Offers & Events</h1>
+                <p class="text-lg lg:text-2xl">Don’t miss out on our latest promotions and exciting happenings</p>
+            </div>
+        </header>
+
+        <!-- Tab Navigation -->
+        <section class="container mx-auto px-4 -mt-8 relative z-10">
+            <div class="bg-white rounded-2xl shadow-2xl p-2 max-w-md mx-auto">
+                <div class="flex gap-2">
+                    <button onclick="showTab('offers')" id="offers-tab"
+                        class="flex-1 flex items-center justify-center gap-2 py-4 px-6 rounded-xl font-bold transition-all duration-300 bg-primary text-white shadow-lg">
+                        <i class="fas fa-tag"></i>
+                        <span>Offers</span>
+                    </button>
+                    <button onclick="showTab('events')" id="events-tab"
+                        class="flex-1 flex items-center justify-center gap-2 py-4 px-6 rounded-xl font-bold transition-all duration-300 bg-base text-primary hover:bg-primary hover:text-white">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Events</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Offers Section -->
+        <section id="offers-content" class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Offer Card 1 -->
+                <div
+                    class="group bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://media.istockphoto.com/id/517269673/photo/hanger-for-clothes.jpg?s=612x612&w=0&k=20&c=BlKUAo05Dzgi3lgI2FJN-f2mHZSglk4wXeyKkzE5ChQ="
+                            alt="Fashion Sale"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute top-4 right-4 bg-red-500 text-white px-4 py-2 rounded-full font-bold text-lg shadow-lg">
+                            50% OFF
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
+                            <h3 class="text-white text-2xl font-bold">Fashion Sale</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 text-black mb-4">
+                            <i class="far fa-clock text-primary"></i>
+                            <span class="font-semibold">Valid until: October 31, 2025</span>
+                        </div>
+                        <p class="text-black mb-4">Enjoy up to 50% off on a wide selection of trendy apparel and
+                            accessories.</p>
+                        <button
+                            class="w-full bg-primary text-white py-3 rounded-xl font-bold hover:shadow-lg transition-all duration-300">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Offer Card 2 -->
+                <div
+                    class="group bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600"
+                            alt="Electronics Offer"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute top-4 right-4 bg-orange-500 text-white px-4 py-2 rounded-full font-bold text-lg shadow-lg">
+                            30% OFF
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
+                            <h3 class="text-white text-2xl font-bold">Electronics Discounts</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 text-black mb-4">
+                            <i class="far fa-clock text-primary"></i>
+                            <span class="font-semibold">Valid until: November 15, 2025</span>
+                        </div>
+                        <p class="text-black mb-4">Get unbeatable prices on the latest gadgets and home electronics.
+                        </p>
+                        <button
+                            class="w-full bg-primary text-white py-3 rounded-xl font-bold hover:shadow-lg transition-all duration-300">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Offer Card 3 -->
+                <div
+                    class="group bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600" alt="Beauty Offer"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute top-4 right-4 bg-pink-500 text-white px-4 py-2 rounded-full font-bold text-lg shadow-lg">
+                            Buy 2 Get 1 Free
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
+                            <h3 class="text-white text-2xl font-bold">Beauty Deals</h3>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 text-black mb-4">
+                            <i class="far fa-clock text-primary"></i>
+                            <span class="font-semibold">Valid until: October 20, 2025</span>
+                        </div>
+                        <p class="text-black mb-4">Exclusive discounts on skincare, makeup, and beauty products.</p>
+                        <button
+                            class="w-full bg-primary text-white py-3 rounded-xl font-bold hover:shadow-lg transition-all duration-300">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events-content" class="container mx-auto px-4 py-16 hidden">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Event Card 1 -->
+                <div
+                    class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600" alt="Music Event"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute top-4 left-4 bg-primary text-white px-4 py-2 rounded-full font-bold shadow-lg">
+                            <i class="fas fa-music mr-2"></i> Music Night
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Live Music Evening</h3>
+
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-start gap-3 text-black">
+                                <i class="fas fa-calendar-day text-primary mt-1"></i>
+                                <span class="font-semibold">Friday, October 25, 2025</span>
+                            </div>
+                            <div class="flex items-start gap-3 text-black">
+                                <i class="fas fa-clock text-primary mt-1"></i>
+                                <span class="font-semibold">7:00 PM – 10:00 PM</span>
+                            </div>
+                            <div class="flex items-start gap-3 text-black">
+                                <i class="fas fa-map-marker-alt text-primary mt-1"></i>
+                                <span class="font-semibold">Central Plaza – Ground Floor</span>
+                            </div>
+                        </div>
+
+                        <p class="text-black mb-6 leading-relaxed">
+                            Join us for an unforgettable evening filled with live music, great atmosphere, and
+                            complimentary drinks.
+                        </p>
+
+                        <button
+                            class="w-full bg-primary text-white py-3 rounded-xl font-bold hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2">
+                            <i class="fas fa-ticket-alt"></i>
+                            <span>Join Now</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Event Card 2 -->
+                <div
+                    class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=600"
+                            alt="Cooking Workshop" class="w-full h-full object-cover">
+                        <div
+                            class="absolute top-4 left-4 bg-orange-500 text-white px-4 py-2 rounded-full font-bold shadow-lg">
+                            <i class="fas fa-utensils mr-2"></i> Workshop
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Italian Cooking Workshop</h3>
+
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-start gap-3 text-black">
+                                <i class="fas fa-calendar-day text-primary mt-1"></i>
+                                <span class="font-semibold">Saturday, November 2, 2025</span>
+                            </div>
+                            <div class="flex items-start gap-3 text-black">
+                                <i class="fas fa-clock text-primary mt-1"></i>
+                                <span class="font-semibold">3:00 PM – 6:00 PM</span>
+                            </div>
+                            <div class="flex items-start gap-3 text-black">
+                                <i class="fas fa-map-marker-alt text-primary mt-1"></i>
+                                <span class="font-semibold">Food Court – Level 3</span>
+                            </div>
+                        </div>
+
+                        <p class="text-black mb-6 leading-relaxed">
+                            Learn authentic Italian cooking secrets from a professional chef. Limited seats available —
+                            register now!
+                        </p>
+
+                        <button
+                            class="w-full bg-primary text-white py-3 rounded-xl font-bold hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Discover More</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Event Card 3 -->
+                <div
+                    class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="relative overflow-hidden h-56">
+                        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=600" alt="Fashion Show"
+                            class="w-full h-full object-cover">
+                        <div
+                            class="absolute top-4 left-4 bg-pink-500 text-white px-4 py-2 rounded-full font-bold shadow-lg">
+                            <i class="fas fa-star mr-2"></i> Special Show
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Autumn 2025 Fashion Show</h3>
+
+                        <div class="space-y-3 mb-6">
+                            <div class="flex items-start gap-3 text-black">
+                                <i class="fas fa-calendar-day text-primary mt-1"></i>
+                                <span class="font-semibold">Sunday, November 10, 2025</span>
+                            </div>
+                            <div class="flex items-start gap-3 text-black">
+                                <i class="fas fa-clock text-primary mt-1"></i>
+                                <span class="font-semibold">6:00 PM – 9:00 PM</span>
+                            </div>
+                            <div class="flex items-start gap-3 text-black">
+                                <i class="fas fa-map-marker-alt text-primary mt-1"></i>
+                                <span class="font-semibold">Grand Hall – Level 2</span>
+                            </div>
+                        </div>
+
+                        <p class="text-black mb-6 leading-relaxed">
+                            Witness the latest fall fashion trends presented by top local and international designers.
+                        </p>
+
+                        <button
+                            class="w-full bg-primary text-white py-3 rounded-xl font-bold hover:shadow-lg transition-all duration-300 flex items-center justify-center gap-2">
+                            <i class="fas fa-ticket-alt"></i>
+                            <span>Reserve Your Seat</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer" class="flex flex-col lg:flex-row">
+        </footer>
+
+    </main>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="./main.js" type="module"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>marjani mall</title>
+    <link rel='icon' type='image/png' href='./src/assets/logo.png'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav id="navbar"
+        class="max-w-6xl fixed lg:top-4 lg:rounded-lg rounded-b-lg right-0 left-0 z-50 mx-auto bg-base backdrop-blur-md flex justify-between items-center shadow-lg lg:border border-white/30 h-20 overflow-hidden">
+    </nav>
+
+    <!-- navbar modal -->
+    <div id="navbar-modal"
+        class="bg-[#201c25] fixed top-[-100vh] left-0 right-0 z-50 h-screen w-screen overflow-hidden overflow-y-auto flex justify-center items-center transition-all duration-500 ease-in-out">
+    </div>
+
+    <main class="overflow-hidden">
+        <!-- hero section -->
+        <div class="flex flex-col lg:flex-row lg:min-h-screen">
+            <!-- Left Section - Image -->
+            <div class="w-full lg:w-1/2 flex justify-end items-center ">
+                <div class="w-full h-full">
+                    <img src="./src/assets/bg-19.webp" alt="hero" title="hero" class=" h-full object-cover">
+                </div>
+            </div>
+
+            <!-- Right Section - Content -->
+            <div id="hero-right"
+                class="w-full lg:w-1/2 bg-[#956e46] flex justify-start items-center p-10 lg:p-16 lg:pb-32 ">
+                <div class="lg:max-w-xl w-full text-white">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                        We help to boost your digital application
+                    </h1>
+                    <p class="text-lg md:text-xl mb-8 leading-relaxed">
+                        Lorem ipsum dolor sit amet, consetetur sadipscing elit
+                    </p>
+                    <button
+                        class="bg-white text-[#956e46] hover:bg-gray-100 font-semibold py-3 px-8 transition duration-300 uppercase">
+                        hire us
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- about marjani mall agency section -->
+        <div class="flex flex-col lg:flex-row lg:items-start">
+            <!-- left Section - Content -->
+            <div class="w-full lg:w-1/2 h-fit flex flex-col justify-center items-end ">
+                <div id="web-projects"
+                    class="lg:max-w-xl bg-[#201c25] w-full text-white p-10 text-lg space-y-4 lg:-translate-y-full">
+                    <h2 class="font-bold text-2xl">web projects</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+                </div>
+                <div id="about-agency"
+                    class=" space-y-8 lg:mt-32 lg:max-w-xl w-full flex flex-col items-start lg:pe-14  relative lg:-translate-y-20 before:content-[''] before:absolute lg:before:w-28 before:w-14 before:h-2 before:bg-[#956e46] before:top-8 before:-left-36 before:z-10">
+                    <h2 class="font-bold lg:text-6xl text-4xl capitalize px-8 pt-8">about marjani mall agency</h2>
+                    <p class="px-8">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
+                    <img src="./src/assets/f83e62e5-f49c-45ca-90c3-d5e1ce9e9b79.png" alt="about marjani mall agency"
+                        title="about marjani mall agency" class="w-full">
+                </div>
+            </div>
+
+            <!-- right Section - Image -->
+            <div class="w-full lg:w-1/2 flex items-center">
+                <div id="web-projects-image" class="lg:max-w-2xl w-fit shadow-lg">
+                    <img src="./src/assets/bg-02-1536x864.webp" alt="about marjani mall agency"
+                        title="about marjani mall agency"
+                        class="lg:w-[50vw] lg:min-h-screen object-cover lg:max-w-none">
+                </div>
+            </div>
+        </div>
+
+        <!-- carousel section -->
+        <div class="bg-[#f8f7f8] py-10">
+            <div
+                class="max-w-6xl container relative before:content-[''] before:absolute lg:before:w-28 before:w-14 before:h-2 before:bg-[#956e46] before:top-14 before:-left-36 before:z-10">
+                <h2 class="font-bold lg:text-6xl text-4xl capitalize p-8">We build unique digital experiences for brands
+                    with power.
+                </h2>
+            </div>
+
+            <!-- carousel -->
+            <div class="bg-[#f8f7f8] py-10 flex justify-end">
+                <div class="px-4 lg:pe-0 py-8 lg:w-4/5 w-full">
+
+                    <!-- Swiper Container -->
+                    <div class="swiper mySwiper">
+                        <div id="carousel-wrapper" class="swiper-wrapper">
+
+
+                        </div>
+
+                        <!-- Navigation buttons -->
+                        <!-- <div class="swiper-button-next"></div> -->
+                        <!-- <div class="swiper-button-prev"></div> -->
+
+                        <!-- Pagination -->
+                        <!-- <div class="swiper-pagination"></div> -->
+                    </div>
+                </div>
+            </div>
+
+
+            <hr class="max-w-6xl container lg:py-10">
+
+            <!-- check all services -->
+            <div class="flex flex-col lg:flex-row justify-between items-center gap-20 max-w-6xl container p-8   ">
+                <h2 class="font-light text-3xl capitalize flex-1">Lorem ipsum dolor sit amet, consectetur adipiscing
+                    elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo dolor sit amet,
+                    consectetur
+                </h2>
+                <button
+                    class="text-white bg-[#956e46] hover:bg-gray-100 font-semibold py-3 px-8 transition duration-300 uppercase w-max">
+                    check all services
+                </button>
+            </div>
+        </div>
+
+        <!-- have an idea in your mind -->
+        <div class="flex flex-col lg:flex-row">
+            <!-- left Section - Content -->
+            <div class="w-full lg:w-1/2 flex justify-end items-center bg-[#201c25] text-white p-8">
+                <div
+                    class="space-y-8 lg:max-w-xl w-full flex flex-col items-start pe-14 relative before:content-[''] before:absolute lg:before:w-28 before:w-14 before:h-2 before:bg-[#956e46] before:top-8 before:-left-36 before:z-10">
+                    <h2 class="font-bold lg:text-6xl text-4xl capitalize">Have an idea in your mind?</h2>
+                    <p class="text-lg">Lorem ipsum dolor sit amet, consetetur sadipscing elit </p>
+                    <button
+                        class="text-white bg-[#956e46] hover:bg-gray-100 font-semibold py-3 px-8 transition duration-300 uppercase w-max">
+                        drop us mail
+                    </button>
+                </div>
+            </div>
+
+            <!-- right Section - Image -->
+            <div class="w-full lg:w-1/2 items-center h-full">
+                <div class="max-w-2xl w-fit">
+                    <img src="./src/assets/bg-04-1536x864.webp" alt="have an idea in your mind"
+                        title="have an idea in your mind"
+                        class="lg:w-[50vw] lg:min-h-[80vh] object-cover lg:max-w-none">
+                </div>
+            </div>
+        </div>
+
+        <!-- Herman, Schmidt and O'Kon -->
+        <div class="flex flex-col lg:flex-row">
+            <!-- left Section - Image -->
+            <div class="w-full lg:w-1/2 items-center h-full">
+                <div class="max-w-2xl w-fit">
+                    <img src="./src/assets/bg-05.webp" alt="Herman, Schmidt and O'Kon" title="Herman, Schmidt and O'Kon"
+                        class="lg:w-[50vw] lg:min-h-[80vh] object-cover lg:max-w-none">
+                </div>
+            </div>
+
+            <!-- right Section - Content -->
+            <div class="w-full lg:w-1/2 flex justify-start items-center bg-[#956e46] text-white p-8">
+                <div
+                    class="space-y-8 lg:max-w-xl w-full flex flex-col items-start lg:ps-32 ps-7 relative text-white before:content-[''] before:absolute lg:before:w-28 before:w-14 before:h-2 before:bg-[#fff] before:top-8 before:-left-10 before:z-10">
+                    <h2 class="font-bold lg:text-6xl text-4xl capitalize">Herman, Schmidt and O'Kon</h2>
+                    <p class="text-lg">Provident asperiores rem. Ipsa laboriosam rerum culpa ex. Temporibus occaecati
+                        dolorem aut saepe.
+                        Perspiciatis enim consequatur impedit a doloremque optio ducimus debitis eum. Alias qui maiores
+                        dolores voluptatem non alias dicta. Beatae placeat a reiciendis omnis asperiores quibusdam
+                        dolor. </p>
+                    <button
+                        class=" text-[#956e46] bg-white hover:bg-black font-semibold py-3 px-8 transition duration-300 uppercase w-max">
+                        drop us mail
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- our selected work -->
+        <div class="flex flex-wrap">
+            <div class="w-1/2 md:w-1/4 aspect-square flex justify-center items-center">
+                <h2 class="lg:text-5xl text-2xl text-center leading-relaxed w-1/2 font-bold capitalize">our selected
+                    work</h2>
+            </div>
+            <div class="w-1/2 md:w-1/4 aspect-square bg-black overflow-hidden">
+                <img src="./src/assets/1.png"
+                    class="w-full h-full object-cover hover:scale-105 hover:opacity-80 transition duration-300 cursor-pointer ">
+            </div>
+            <div class="w-1/2 md:w-1/4 aspect-square bg-black overflow-hidden">
+                <img src="./src/assets/2.png"
+                    class="w-full h-full object-cover hover:scale-105 hover:opacity-80 transition duration-300 cursor-pointer ">
+            </div>
+            <div class="w-1/2 md:w-1/4 aspect-square bg-black overflow-hidden">
+                <img src="./src/assets/3.png"
+                    class="w-full h-full object-cover hover:scale-105 hover:opacity-80 transition duration-300 cursor-pointer ">
+            </div>
+            <div class="w-1/2 md:w-1/4 aspect-square bg-black overflow-hidden">
+                <img src="./src/assets/4.png"
+                    class="w-full h-full object-cover hover:scale-105 hover:opacity-80 transition duration-300 cursor-pointer ">
+            </div>
+            <div class="w-1/2 md:w-1/4 aspect-square bg-black overflow-hidden">
+                <img src="./src/assets/5.png"
+                    class="w-full h-full object-cover hover:scale-105 hover:opacity-80 transition duration-300 cursor-pointer ">
+            </div>
+            <div class="w-1/2 md:w-1/4 aspect-square bg-black overflow-hidden">
+                <img src="./src/assets/6.png"
+                    class="w-full h-full object-cover hover:scale-105 hover:opacity-80 transition duration-300 cursor-pointer ">
+            </div>
+            <div class="w-1/2 md:w-1/4 aspect-square flex justify-center items-center">
+                <h2 class="lg:text-8xl text-6xl text-center leading-relaxed w-1/2 font-bold capitalize"><i
+                        class="fa-solid fa-arrow-right text-[#956e46]"></i></h2>
+            </div>
+        </div>
+
+        <!-- Our awards and achievement -->
+        <div class="flex flex-col lg:flex-row min-h-screen">
+            <!-- left Section - Content -->
+            <div class="w-full lg:w-1/2 flex justify-end items-center py-16 lg:py-0">
+                <div class="lg:max-w-xl w-full px-4 sm:px-6 lg:px-8 py-12 lg:py-24 relative space-y-8">
+                    <div
+                        class="space-y-8 lg:max-w-xl w-full flex flex-col items-start pe-14 relative before:content-[''] before:absolute lg:before:w-28 before:w-14 before:h-2 before:bg-[#956e46] before:top-8 before:-left-36 before:z-10">
+                        <h2 class="font-bold lg:text-6xl text-4xl capitalize">Our awards and achievement</h2>
+
+                    </div>
+                    <div class="grid lg:grid-cols-2 grid-cols-1 gap-4 lg:w-[40vw]">
+                        <div class="p-4">
+                            <div
+                                class="flex flex-col h-full p-4 gap-3 bg-[#f8f7f8] hover:shadow-lg transition-shadow duration-300">
+                                <img src="./src/assets/7ba6b74e-5f79-4bbd-8800-488177572f66.png"
+                                    alt="Best App Design Award" class="w-full h-32 object-contain bg-white p-2"
+                                    loading="lazy">
+                                <h3 class="text-center font-bold text-lg p-2">Best App Design Award</h3>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <div
+                                class="flex flex-col h-full p-4 gap-3 bg-[#f8f7f8] hover:shadow-lg transition-shadow duration-300">
+                                <img src="./src/assets/7ba6b74e-5f79-4bbd-8800-488177572f66.png"
+                                    alt="Best App Design Award" class="w-full h-32 object-contain bg-white p-2"
+                                    loading="lazy">
+                                <h3 class="text-center font-bold text-lg p-2">Best App Design Award</h3>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <div
+                                class="flex flex-col h-full p-4 gap-3 bg-[#f8f7f8] hover:shadow-lg transition-shadow duration-300">
+                                <img src="./src/assets/7ba6b74e-5f79-4bbd-8800-488177572f66.png"
+                                    alt="Best App Design Award" class="w-full h-32 object-contain bg-white p-2"
+                                    loading="lazy">
+                                <h3 class="text-center font-bold text-lg p-2">Best App Design Award</h3>
+                            </div>
+                        </div>
+                        <div class="p-4">
+                            <div
+                                class="flex flex-col h-full p-4 gap-3 bg-[#f8f7f8] hover:shadow-lg transition-shadow duration-300">
+                                <img src="./src/assets/7ba6b74e-5f79-4bbd-8800-488177572f66.png"
+                                    alt="Best App Design Award" class="w-full h-32 object-contain bg-white p-2"
+                                    loading="lazy">
+                                <h3 class="text-center font-bold text-lg p-2">Best App Design Award</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- right Section - Image -->
+            <div class="w-full lg:w-1/2 h-[50vh] lg:h-auto">
+                <img src="./src/assets/bg-04-1536x864.webp" alt="Our Awards and Achievements"
+                    class="w-full h-full object-cover" loading="lazy">
+            </div>
+        </div>
+
+        <!-- testimonial -->
+        <div class="bg-[#f8f7f8]">
+            <div class="container flex flex-col items-center py-20 gap-5">
+                <div class="w-40 aspect-square rounded-full overflow-hidden">
+                    <img src="./src/assets/c80c2e77-3238-4942-99d4-12610e0b275e.png" alt="user prifile picture"
+                        title="user prifile picture" class="w-full h-full object-cover">
+                </div>
+                <div class="flex flex-col items-center">
+                    <h2 class="lg:text-2xl text-xl font-bold">Joey Sawayn</h2>
+                    <p class="text-black/50 lg:text-lg text-md font-bold">Forward Integration Specialist</p>
+                    <p class="lg:text-4xl text-2xl font-extralight text-center mt-10 lg:px-32 px-8">Delectus excepturi
+                        et harum. Et fugiat
+                        est
+                        sunt.
+                        Reprehenderit blanditiis impedit eos dolorum dolor qui non illo. Nisi excepturi laudantium aut
+                        ut
+                        nulla a. Eum sequi accusamus aperiam eaque rerum error non et. </p>
+                </div>
+            </div>
+            <hr class="container">
+            <div class="max-w-6xl container flex flex-wrap lg:flex-nowrap gap-3 py-20 justify-center ">
+                <div class="w-[calc(50%-16px)] lg:w-fit">
+                    <img src="./src/assets/7ba6b74e-5f79-4bbd-8800-488177572f66.png" alt="Best App Design Award"
+                        class="w-full h-32 object-contain bg-white p-2" loading="lazy">
+                </div>
+                <div class="w-[calc(50%-16px)] lg:w-fit">
+                    <img src="./src/assets/7ba6b74e-5f79-4bbd-8800-488177572f66.png" alt="Best App Design Award"
+                        class="w-full h-32 object-contain bg-white p-2" loading="lazy">
+                </div>
+                <div class="w-[calc(50%-16px)] lg:w-fit">
+                    <img src="./src/assets/7ba6b74e-5f79-4bbd-8800-488177572f66.png" alt="Best App Design Award"
+                        class="w-full h-32 object-contain bg-white p-2" loading="lazy">
+                </div>
+                <div class="w-[calc(50%-16px)] lg:w-fit">
+                    <img src="./src/assets/7ba6b74e-5f79-4bbd-8800-488177572f66.png" alt="Best App Design Award"
+                        class="w-full h-32 object-contain bg-white p-2" loading="lazy">
+                </div>
+                <div class="w-[calc(50%-16px)] lg:w-fit">
+                    <img src="./src/assets/7ba6b74e-5f79-4bbd-8800-488177572f66.png" alt="Best App Design Award"
+                        class="w-full h-32 object-contain bg-white p-2" loading="lazy">
+                </div>
+                <div class="w-[calc(50%-16px)] lg:w-fit">
+                    <img src="./src/assets/7ba6b74e-5f79-4bbd-8800-488177572f66.png" alt="Best App Design Award"
+                        class="w-full h-32 object-contain bg-white p-2" loading="lazy">
+                </div>
+            </div>
+        </div>
+
+        <!-- footer -->
+        <footer id="footer" class="flex flex-col lg:flex-row">
+        </footer>
+
+    </main>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="./main.js" type="module"></script>
+
+
+
+</body>
+
+</html>

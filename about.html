@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>marjani mall</title>
+    <link rel='icon' type='image/png' href='./src/assets/logo.png'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav id="navbar"
+        class="max-w-6xl fixed lg:top-4 lg:rounded-lg rounded-b-lg right-0 left-0 z-50 mx-auto bg-base backdrop-blur-md flex justify-between items-center shadow-lg lg:border border-white/30 h-20 overflow-hidden">
+    </nav>
+
+    <!-- navbar modal -->
+    <div id="navbar-modal"
+        class="bg-[#201c25] fixed top-[-100vh] left-0 right-0 z-50 h-screen w-screen overflow-hidden overflow-y-auto flex justify-center items-center transition-all duration-500 ease-in-out">
+
+    </div>
+
+    <main class="overflow-hidden">
+
+        <!-- hero section -->
+        <header class="h-[90vh] w-screen relative">
+            <img src="./src/assets/about/heroimage.jpg" alt="hero image"
+                class="h-full w-full object-cover object-center brightness-50">
+            <div
+                class="absolute h-full inset-0 flex flex-col justify-center items-center container text-center text-white gap-4 px-4">
+                <div class="flex items-center gap-3 w-fit">
+                    <div
+                        class="rounded-tl-3xl rounded-br-3xl backdrop-blur-lg bg-white/20 border-2 border-white p-3 w-20 h-20 flex flex-col justify-center items-center">
+                        <p class="font-extrabold text-xl">500+</p>
+                        <p class="text-xs">shops</p>
+                    </div>
+                    <div
+                        class="rounded-tl-3xl rounded-br-3xl backdrop-blur-lg bg-white/20 border-2 border-white p-3 w-20 h-20 flex flex-col justify-center items-center">
+                        <p class="font-extrabold text-xl">2k+</p>
+                        <p class="text-xs">parking</p>
+                    </div>
+                    <div
+                        class="rounded-tl-3xl rounded-br-3xl backdrop-blur-lg bg-white/20 border-2 border-white p-3 w-20 h-20 flex flex-col justify-center items-center">
+                        <p class="font-extrabold text-xl">10k+</p>
+                        <p class="text-xs">visitor</p>
+                    </div>
+                </div>
+                <h1 class="text-4xl lg:text-6xl font-bold">About Us</h1>
+                <p class="text-lg lg:text-2xl">Discover the story behind Marjani Mall</p>
+            </div>
+
+        </header>
+
+        <!-- contact section -->
+        <section class="py-12 px-4 md:px-8 lg:px-16 bg-base">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary">Visit Our Location</h2>
+                    <p class="mt-4 text-lg text-primary/80 max-w-2xl mx-auto">Find us easily and get in touch with our
+                        team for any inquiries</p>
+                </div>
+
+                <div class="flex flex-col lg:flex-row bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <!-- Left side - Contact Information -->
+                    <div class="w-full lg:w-1/2 p-8 md:p-12">
+                        <div class="mb-8">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Location</h3>
+                            <div class="flex items-start mb-4">
+                                <i class="fas fa-map-marker-alt text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <p class="font-medium text-gray-800">123 Business Avenue</p>
+                                    <p class="text-gray-600">Suite 450, Downtown District</p>
+                                    <p class="text-gray-600">New York, NY 10001</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start mb-4">
+                                <i class="fas fa-clock text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <p class="font-medium text-gray-800">Opening Hours</p>
+                                    <p class="text-gray-600">Monday - Friday: 9:00 AM - 6:00 PM</p>
+                                    <p class="text-gray-600">Saturday: 10:00 AM - 4:00 PM</p>
+                                    <p class="text-gray-600">Sunday: Closed</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start mb-6">
+                                <i class="fas fa-phone text-primary mt-1 mr-3"></i>
+                                <div>
+                                    <p class="font-medium text-gray-800">Contact Information</p>
+                                    <p class="text-gray-600">Phone: (555) 123-4567</p>
+                                    <p class="text-gray-600">Email: info@example.com</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex space-x-4">
+                            <a href="https://maps.app.goo.gl/2N9WiDf9HZM3Epcc9"
+                                class="flex items-center justify-center bg-primary hover:bg-primary/90 text-white font-medium py-3 px-6 rounded-lg transition-colors duration-300 w-full">
+                                <i class="fas fa-directions mr-2"></i>
+                                Get Directions
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right side - Map -->
+                    <div class="w-full lg:w-1/2 h-80 md:h-96 lg:h-auto">
+                        <!-- Embedded Google Map -->
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11763.642434069918!2d-7.720492144827504!3d33.574213086136766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7d4a3378c533f%3A0xe09c544568823a53!2sMarjane%20Morocco%20Mall!5e0!3m2!1sen!2seg!4v1759831907012!5m2!1sen!2seg"
+                            class="h-full w-full" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <!-- Additional Information Section -->
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary/20 p-3 rounded-lg mr-4">
+                                <i class="fas fa-parking text-primary text-xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800">Parking Information</h3>
+                        </div>
+                        <p class="text-gray-600">Free parking available in our dedicated lot with 50+ spaces for
+                            visitors.</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary/20 p-3 rounded-lg mr-4">
+                                <i class="fas fa-bus text-primary text-xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800">Public Transport</h3>
+                        </div>
+                        <p class="text-gray-600">Easily accessible via bus routes 12, 24, and 45. Subway station is 2
+                            blocks away.</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-primary/20 p-3 rounded-lg mr-4">
+                                <i class="fas fa-wheelchair text-primary text-xl"></i>
+                            </div>
+                            <h3 class="text-lg font-bold text-gray-800">Accessibility</h3>
+                        </div>
+                        <p class="text-gray-600">Our facility is fully wheelchair accessible with ramps and elevators.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- footer -->
+        <footer id="footer" class="flex flex-col lg:flex-row">
+
+        </footer>
+
+    </main>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="./main.js" type="module"></script>
+
+
+
+</body>
+
+</html>

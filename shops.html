@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Shops - Marjani Mall</title>
+    <link rel='icon' type='image/png' href='./src/assets/logo.png'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-purple-50 via-white to-pink-50">
+    <!-- Navbar -->
+    <nav id="navbar"
+        class="max-w-6xl fixed lg:top-4 lg:rounded-lg rounded-b-lg right-0 left-0 z-50 mx-auto bg-base backdrop-blur-md flex justify-between items-center shadow-lg lg:border border-white/30 h-20 overflow-hidden">
+    </nav>
+
+    <!-- Navbar Modal -->
+    <div id="navbar-modal"
+        class="bg-[#201c25] fixed top-[-100vh] left-0 right-0 z-50 h-screen w-screen overflow-hidden overflow-y-auto flex justify-center items-center transition-all duration-500 ease-in-out">
+    </div>
+
+    <main class="overflow-hidden">
+
+        <!-- Hero Section -->
+        <header class="h-[90vh] w-screen relative">
+            <img src="./src/assets/shops/heroimage.jpg" alt="hero image"
+                class="h-full w-full object-cover object-center brightness-50">
+            <div
+                class="absolute h-full inset-0 flex flex-col justify-center items-center container mx-auto text-center text-white gap-4 px-4">
+                <div class="flex gap-4 mb-4">
+                    <i class="fas fa-bag-shopping text-5xl lg:text-7xl animate-pulse"></i>
+                </div>
+                <h1 class="text-4xl lg:text-6xl font-bold">Shops</h1>
+                <p class="text-lg lg:text-2xl">Explore a world of shopping experiences at Marjani Mall</p>
+            </div>
+        </header>
+
+        <!-- Categories -->
+        <section class="container mx-auto px-4 -mt-8 relative z-10">
+            <div class="bg-white rounded-2xl shadow-2xl p-4 max-w-3xl mx-auto flex flex-wrap justify-center gap-4">
+                <button onclick="showCategory('fashion')" id="fashion"
+                    class="category-btn active flex flex-col items-center bg-primary/20 p-5 rounded-lg w-32 h-20 justify-center hover:scale-105 transition">
+                    <i class="fa-solid fa-shirt  text-2xl mb-1"></i>
+                    <strong class="text-sm text-center">Fashion</strong>
+                </button>
+
+                <button onclick="showCategory('food')" id="food"
+                    class="category-btn flex flex-col items-center bg-primary/20 p-5 rounded-lg w-32 h-20 justify-center hover:scale-105 transition">
+                    <i class="fa-solid fa-utensils  text-2xl mb-1"></i>
+                    <strong class="text-sm text-center">Food</strong>
+                </button>
+
+                <button onclick="showCategory('entertainment')" id="entertainment"
+                    class="category-btn flex flex-col items-center bg-primary/20 p-5 rounded-lg w-32 h-20 justify-center hover:scale-105 transition">
+                    <i class="fa-solid fa-film  text-2xl mb-1"></i>
+                    <strong class="text-sm text-center">Entertainment</strong>
+                </button>
+
+                <button onclick="showCategory('electronics')" id="electronics"
+                    class="category-btn flex flex-col items-center bg-primary/20 p-5 rounded-lg w-32 h-20 justify-center hover:scale-105 transition">
+                    <i class="fa-solid fa-laptop  text-2xl mb-1"></i>
+                    <strong class="text-sm text-center">Electronics</strong>
+                </button>
+
+                <button onclick="showCategory('beauty')" id="beauty"
+                    class="category-btn flex flex-col items-center bg-primary/20 p-5 rounded-lg w-32 h-20 justify-center hover:scale-105 transition">
+                    <i class="fa-solid fa-spa  text-2xl mb-1"></i>
+                    <strong class="text-sm text-center">Beauty</strong>
+                </button>
+            </div>
+        </section>
+
+        <!-- Category Content Sections -->
+        <section class="container mx-auto px-4 py-16">
+
+            <!-- FASHION -->
+            <div id="fashion-content" class="category-content grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white shadow-xl rounded-2xl overflow-hidden">
+                    <img src="https://wallpapers.com/images/hd/elegant-zara-store-at-night-7l2ubp90tirvsbze.jpg"
+                        class="h-64 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2 text-center">ZARA</h3>
+                        <p class="text-gray-600 text-center">Trendy clothing for men, women, and kids — from everyday
+                            wear
+                            to evening fashion.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white shadow-xl rounded-2xl overflow-hidden">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.5O9iCMbliyTqB3AcCA0sGgHaE7?cb=12&w=500&h=333"
+                        class="h-64 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2 text-center">H&M</h3>
+                        <p class="text-gray-600 text-center">Affordable modern styles and seasonal collections for all
+                            ages.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FOOD -->
+            <div id="food-content" class="category-content hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white shadow-xl rounded-2xl overflow-hidden">
+                    <img src="https://th.bing.com/th/id/R.462570d6b6909de96e3348b64bfd26dd?rik=zUjX3WSK2AItJQ&riu=http%3a%2f%2fu.osu.edu%2fcommoditychaincoffee%2ffiles%2f2015%2f04%2fStarbucks-storefront.png"
+                        class="h-64 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2 text-center">Starbucks</h3>
+                        <p class="text-gray-600 text-center">Enjoy handcrafted beverages and snacks at your favorite
+                            café.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white shadow-xl rounded-2xl overflow-hidden">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.XT-zsS8l0CmRPA4mpxfqmAHaEk?cb=12&rs=1"
+                        class="h-64 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2 text-center">Chili’s</h3>
+                        <p class="text-gray-600 text-center">American and Tex-Mex favorites in a fun and cozy
+                            atmosphere.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ENTERTAINMENT -->
+            <div id="entertainment-content"
+                class="category-content hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white shadow-xl rounded-2xl overflow-hidden">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.OZ_hP8zuP6lubHAnThDqBgHaE7?cb=12&rs=1"
+                        class="h-64 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2 text-center">VOX Cinemas</h3>
+                        <p class="text-gray-600 text-center">Watch the latest movies in luxury with Dolby Atmos sound.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ELECTRONICS -->
+            <div id="electronics-content"
+                class="category-content hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white shadow-xl rounded-2xl overflow-hidden">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.kBSrU3kOqFHuZFlJYlVgcAHaE7?rs=1"
+                        class="h-64 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2 text-center">Virgin Megastore</h3>
+                        <p class="text-gray-600 text-center">Latest tech gadgets, accessories, and entertainment
+                            products.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BEAUTY -->
+            <div id="beauty-content"
+                class="category-content hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white shadow-xl rounded-2xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1616394584738-06a785c4e0a4"
+                        class="h-64 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2 text-center">Sephora</h3>
+                        <p class="text-gray-600 text-center">Discover premium beauty, skincare, and fragrance products.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <div class="container mx-auto px-4">
+            <!-- mall inside map section -->
+            <div
+                class="grid lg:grid-cols-2 grid-cols-1 gap-2 bg-primary/10 rounded-t-2xl shadow-lg overflow-hidden my-16 p-8">
+                <div class="">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/050/593/410/small_2x/3d-shopping-mall-front-view-isolate-on-transparency-background-png.png"
+                        alt="mall map" class="w-full h-80 object-contain">
+                </div>
+                <div class="flex flex-col justify-center items-center">
+                    <h2 class="text-3xl font-bold mb-4 text-primary">Explore Our Mall Map</h2>
+                    <button
+                        class="text-lg font-bold text-center text-base bg-primary hover:bg-primary/90 transition-all duration-300 w-fit px-3 py-2 rounded">download
+                        map</button>
+                </div>
+            </div>
+
+            <!-- 🛍️ Featured Stores Section -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4">
+                <!-- Zara -->
+                <div class="p-4">
+                    <div class="bg-white border border-primary/10 overflow-hidden h-full rounded-t-2xl">
+                        <div class="overflow-hidden flex items-center justify-center py-10 px-8">
+                            <img src="https://logos-world.net/wp-content/uploads/2020/05/Zara-Logo-2019-present.png"
+                                class="h-20 block object-contain" alt="Zara Store">
+                        </div>
+                        <div class="px-6 pb-3 flex flex-col justify-between flex-1">
+                            <button
+                                class="text-lg font-bold text-center text-base bg-primary hover:bg-primary/90 transition-all duration-300 w-fit px-3 py-2 m-auto rounded">view
+                                more</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- h&m -->
+                <div class="p-4">
+                    <div class="bg-white border border-primary/10 overflow-hidden h-full rounded-t-2xl">
+                        <div class="overflow-hidden flex items-center justify-center py-10 px-8">
+                            <img src="https://logos-world.net/wp-content/uploads/2020/04/HM-Logo.png"
+                                class="h-20 block object-contain" alt="h&m Store">
+                        </div>
+                        <div class="px-6 pb-3 flex flex-col justify-between flex-1">
+                            <button
+                                class="text-lg font-bold text-center text-base bg-primary hover:bg-primary/90 transition-all duration-300 w-fit px-3 py-2 m-auto rounded">view
+                                more</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- burger -->
+                <div class="p-4">
+                    <div class="bg-white border border-primary/10 overflow-hidden h-full rounded-t-2xl">
+                        <div class="overflow-hidden flex items-center justify-center py-10 px-8">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png"
+                                class="h-20 block object-contain" alt="burger Store">
+                        </div>
+                        <div class="px-6 pb-3 flex flex-col justify-between flex-1">
+                            <button
+                                class="text-lg font-bold text-center text-base bg-primary hover:bg-primary/90 transition-all duration-300 w-fit px-3 py-2 m-auto rounded">view
+                                more</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- lcw -->
+                <div class="p-4">
+                    <div class="bg-white border border-primary/10 overflow-hidden h-full rounded-t-2xl">
+                        <div class="overflow-hidden flex items-center justify-center py-10 px-8">
+                            <img src="https://metroportavm.com.tr/tema/genel/uploads/referanslar/LCWaikiki-Logo-1.jpg"
+                                class="h-20 block object-contain" alt="lcw Store">
+                        </div>
+                        <div class="px-6 pb-3 flex flex-col justify-between flex-1">
+                            <button
+                                class="text-lg font-bold text-center text-base bg-primary hover:bg-primary/90 transition-all duration-300 w-fit px-3 py-2 m-auto rounded">view
+                                more</button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer id="footer" class="flex flex-col lg:flex-row"></footer>
+    </main>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="./main.js" type="module"></script>
+    <script>
+        function showCategory(category) {
+            document.querySelectorAll('.category-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById(`${category}-content`).classList.remove('hidden');
+
+            document.querySelectorAll('.category-btn').forEach(btn => {
+                btn.classList.remove('bg-primary', 'text-white');
+                btn.classList.add('bg-primary/20');
+            });
+            const activeBtn = document.getElementById(category);
+            activeBtn.classList.add('bg-primary', 'text-white');
+            activeBtn.classList.remove('bg-primary/20');
+        }
+    </script>
+</body>
+
+</html>

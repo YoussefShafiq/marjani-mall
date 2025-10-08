@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Plan Your Visit - Marjani Mall</title>
+    <link rel='icon' type='image/png' href='./src/assets/logo.png'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+</head>
+
+<body class="bg-gradient-to-br from-purple-50 via-white to-pink-50">
+    <!-- Navbar -->
+    <nav id="navbar"
+        class="max-w-6xl fixed lg:top-4 lg:rounded-lg rounded-b-lg right-0 left-0 z-50 mx-auto bg-base backdrop-blur-md flex justify-between items-center shadow-lg lg:border border-white/30 h-20 overflow-hidden">
+    </nav>
+
+    <!-- Navbar Modal -->
+    <div id="navbar-modal"
+        class="bg-[#201c25] fixed top-[-100vh] left-0 right-0 z-50 h-screen w-screen overflow-hidden overflow-y-auto flex justify-center items-center transition-all duration-500 ease-in-out">
+    </div>
+
+    <main class="overflow-hidden">
+
+        <!-- Hero Section -->
+        <header class="h-[90vh] w-screen relative">
+            <img src="./src/assets/shops/heroimage.jpg" alt="Hero image"
+                class="h-full w-full object-cover object-center brightness-50">
+            <div
+                class="absolute h-full inset-0 flex flex-col justify-center items-center container mx-auto text-center text-white gap-4 px-4">
+                <div class="flex gap-4 mb-4">
+                    <i class="fas fa-map-marked-alt text-5xl lg:text-7xl animate-pulse"></i>
+                </div>
+                <h1 class="text-4xl lg:text-6xl font-bold capitalize">Plan Your Visit</h1>
+                <p class="text-lg lg:text-2xl">Everything you need to know before visiting Marjani Mall</p>
+            </div>
+        </header>
+
+        <!-- Quick Info Cards -->
+        <section class="container mx-auto px-4 -mt-16 relative z-10 mb-16">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Location Card -->
+                <div
+                    class="bg-white rounded-2xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                            <i class="fas fa-map-marker-alt text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800">Location</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">123 Downtown Avenue, City Center, State 12345</p>
+                </div>
+
+                <!-- Hours Card -->
+                <div
+                    class="bg-white rounded-2xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                            <i class="fas fa-clock text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800">Opening Hours</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">Daily: 10:00 AM - 10:00 PM<br>Friday: 2:00 PM - 11:00 PM
+                    </p>
+                </div>
+
+                <!-- Parking Card -->
+                <div
+                    class="bg-white rounded-2xl shadow-2xl p-6 hover:shadow-3xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="flex items-center gap-4 mb-4">
+                        <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                            <i class="fas fa-parking text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800">Parking</h3>
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">Free parking available<br>2,000+ spaces</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="container mx-auto px-4 py-16">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-4">Frequently Asked Questions</h2>
+                <p class="text-lg text-gray-600">Find answers to common questions about visiting Marjani Mall</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto space-y-4">
+
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <button data-faq-toggle="1"
+                        class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-50 transition-colors duration-300">
+                        <div class="flex items-center gap-4 flex-1">
+                            <div
+                                class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">Where is Marjani Mall located?</h3>
+                        </div>
+                        <i data-faq-icon="1"
+                            class="fas fa-chevron-down text-primary text-xl transition-transform duration-300"></i>
+                    </button>
+                    <div data-faq-content="1" class="hidden px-6 pb-6">
+                        <div class="pl-16 text-gray-600 leading-relaxed">
+                            <p class="mb-4">Marjani Mall is conveniently located at:</p>
+                            <p class="font-semibold text-gray-800 mb-2">123 Downtown Avenue, City Center, State 12345
+                            </p>
+                            <p class="mb-4">Our prime location in the heart of the city makes us easily accessible from
+                                all major highways and neighborhoods.</p>
+                            <a href="#"
+                                class="inline-flex items-center gap-2 text-primary font-semibold hover:underline">
+                                <i class="fas fa-directions"></i>
+                                Get Directions
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <button data-faq-toggle="2"
+                        class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-50 transition-colors duration-300">
+                        <div class="flex items-center gap-4 flex-1">
+                            <div
+                                class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-white text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">What are the mall's operating hours?</h3>
+                        </div>
+                        <i data-faq-icon="2"
+                            class="fas fa-chevron-down text-primary text-xl transition-transform duration-300"></i>
+                    </button>
+                    <div data-faq-content="2" class="hidden px-6 pb-6">
+                        <div class="pl-16 text-gray-600 leading-relaxed">
+                            <p class="mb-4">Marjani Mall welcomes you during the following hours:</p>
+                            <div class="space-y-2 mb-4">
+                                <div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+                                    <span class="font-semibold text-gray-800">Sunday - Thursday:</span>
+                                    <span class="text-primary font-bold">10:00 AM - 10:00 PM</span>
+                                </div>
+                                <div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+                                    <span class="font-semibold text-gray-800">Friday:</span>
+                                    <span class="text-primary font-bold">2:00 PM - 11:00 PM</span>
+                                </div>
+                                <div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
+                                    <span class="font-semibold text-gray-800">Saturday:</span>
+                                    <span class="text-primary font-bold">10:00 AM - 11:00 PM</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-500">* Individual store hours may vary. Please check with
+                                specific retailers for their operating hours.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <button data-faq-toggle="3"
+                        class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-50 transition-colors duration-300">
+                        <div class="flex items-center gap-4 flex-1">
+                            <div
+                                class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-parking text-white text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">Is parking available at the mall?</h3>
+                        </div>
+                        <i data-faq-icon="3"
+                            class="fas fa-chevron-down text-primary text-xl transition-transform duration-300"></i>
+                    </button>
+                    <div data-faq-content="3" class="hidden px-6 pb-6">
+                        <div class="pl-16 text-gray-600 leading-relaxed">
+                            <p class="mb-4">Yes! Marjani Mall offers extensive parking facilities:</p>
+                            <div class="grid md:grid-cols-2 gap-4 mb-4">
+                                <div class="p-4 bg-green-50 rounded-lg border border-green-200">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-check-circle text-green-600"></i>
+                                        <span class="font-semibold text-gray-800">Free Parking</span>
+                                    </div>
+                                    <p class="text-sm">Complimentary for all visitors</p>
+                                </div>
+                                <div class="p-4 bg-blue-50 rounded-lg border border-blue-200">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-car text-blue-600"></i>
+                                        <span class="font-semibold text-gray-800">2,000+ Spaces</span>
+                                    </div>
+                                    <p class="text-sm">Ample parking available</p>
+                                </div>
+                                <div class="p-4 bg-purple-50 rounded-lg border border-purple-200">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-wheelchair text-purple-600"></i>
+                                        <span class="font-semibold text-gray-800">Accessible Spots</span>
+                                    </div>
+                                    <p class="text-sm">Reserved for visitors with disabilities</p>
+                                </div>
+                                <div class="p-4 bg-pink-50 rounded-lg border border-pink-200">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-baby-carriage text-pink-600"></i>
+                                        <span class="font-semibold text-gray-800">Family Parking</span>
+                                    </div>
+                                    <p class="text-sm">Convenient spots for families</p>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-500">Parking is available on multiple levels with easy access to
+                                all mall entrances.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <button data-faq-toggle="4"
+                        class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-50 transition-colors duration-300">
+                        <div class="flex items-center gap-4 flex-1">
+                            <div
+                                class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-bus text-white text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">How can I reach the mall using public
+                                transportation?</h3>
+                        </div>
+                        <i data-faq-icon="4"
+                            class="fas fa-chevron-down text-primary text-xl transition-transform duration-300"></i>
+                    </button>
+                    <div data-faq-content="4" class="hidden px-6 pb-6">
+                        <div class="pl-16 text-gray-600 leading-relaxed">
+                            <p class="mb-4">Marjani Mall is easily accessible via various public transportation options:
+                            </p>
+
+                            <div class="space-y-4 mb-4">
+                                <div class="flex gap-4 p-4 bg-blue-50 rounded-lg">
+                                    <div
+                                        class="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-subway text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800 mb-1">Metro/Subway</h4>
+                                        <p class="text-sm mb-2">Exit at "City Center Station" (Blue Line)</p>
+                                        <p class="text-sm text-gray-500">5-minute walk to the mall entrance</p>
+                                    </div>
+                                </div>
+
+                                <div class="flex gap-4 p-4 bg-green-50 rounded-lg">
+                                    <div
+                                        class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-bus text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800 mb-1">Bus Routes</h4>
+                                        <p class="text-sm mb-2">Routes: 12, 45, 67, 89, 102</p>
+                                        <p class="text-sm text-gray-500">Bus stop located directly in front of the mall
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="flex gap-4 p-4 bg-yellow-50 rounded-lg">
+                                    <div
+                                        class="w-10 h-10 bg-yellow-600 rounded-full flex items-center justify-center flex-shrink-0">
+                                        <i class="fas fa-taxi text-white"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-gray-800 mb-1">Taxi & Ride-sharing</h4>
+                                        <p class="text-sm mb-2">Dedicated drop-off zones available</p>
+                                        <p class="text-sm text-gray-500">Uber, Lyft, and local taxi services accepted
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="p-4 bg-gray-100 rounded-lg">
+                                <p class="text-sm"><i class="fas fa-info-circle text-primary mr-2"></i>Free shuttle
+                                    service available from major hotels on weekends</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <button data-faq-toggle="5"
+                        class="w-full flex items-center justify-between p-6 text-left hover:bg-gray-50 transition-colors duration-300">
+                        <div class="flex items-center gap-4 flex-1">
+                            <div
+                                class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-wheelchair text-white text-xl"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">What accessibility services are available for
+                                people with disabilities?</h3>
+                        </div>
+                        <i data-faq-icon="5"
+                            class="fas fa-chevron-down text-primary text-xl transition-transform duration-300"></i>
+                    </button>
+                    <div data-faq-content="5" class="hidden px-6 pb-6">
+                        <div class="pl-16 text-gray-600 leading-relaxed">
+                            <p class="mb-4">Marjani Mall is committed to providing an inclusive shopping experience with
+                                comprehensive accessibility features:</p>
+
+                            <div class="grid md:grid-cols-2 gap-4 mb-4">
+                                <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-primary">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-wheelchair text-primary"></i>
+                                        <span class="font-semibold text-gray-800">Wheelchair Access</span>
+                                    </div>
+                                    <p class="text-sm">Ramps and elevators throughout the mall</p>
+                                </div>
+
+                                <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-primary">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-parking text-primary"></i>
+                                        <span class="font-semibold text-gray-800">Reserved Parking</span>
+                                    </div>
+                                    <p class="text-sm">Designated accessible parking spaces</p>
+                                </div>
+
+                                <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-primary">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-restroom text-primary"></i>
+                                        <span class="font-semibold text-gray-800">Accessible Restrooms</span>
+                                    </div>
+                                    <p class="text-sm">Facilities on every floor</p>
+                                </div>
+
+                                <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-primary">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-elevator text-primary"></i>
+                                        <span class="font-semibold text-gray-800">Elevators</span>
+                                    </div>
+                                    <p class="text-sm">Wide elevators with audio announcements</p>
+                                </div>
+
+                                <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-primary">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-shopping-cart text-primary"></i>
+                                        <span class="font-semibold text-gray-800">Wheelchair Rental</span>
+                                    </div>
+                                    <p class="text-sm">Available at information desks</p>
+                                </div>
+
+                                <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-primary">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-hands-helping text-primary"></i>
+                                        <span class="font-semibold text-gray-800">Assistance Service</span>
+                                    </div>
+                                    <p class="text-sm">Staff available to help</p>
+                                </div>
+
+                                <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-primary">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-sign-language text-primary"></i>
+                                        <span class="font-semibold text-gray-800">Sign Language</span>
+                                    </div>
+                                    <p class="text-sm">Interpreters available upon request</p>
+                                </div>
+
+                                <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-primary">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <i class="fas fa-universal-access text-primary"></i>
+                                        <span class="font-semibold text-gray-800">Braille Signage</span>
+                                    </div>
+                                    <p class="text-sm">Throughout the mall</p>
+                                </div>
+                            </div>
+
+                            <div class="p-4 bg-primary/10 rounded-lg">
+                                <p class="text-sm font-semibold text-gray-800 mb-2"><i
+                                        class="fas fa-phone text-primary mr-2"></i>Need special assistance?</p>
+                                <p class="text-sm">Contact our guest services at +1 (555) 123-4567 or visit any
+                                    information desk for personalized support.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact CTA Section -->
+        <section class="container mx-auto px-4 pb-16">
+            <div class="bg-primary/20 rounded-3xl p-8 md:p-12 text-center text-black shadow-2xl">
+                <div class="max-w-3xl mx-auto">
+                    <i class="fas fa-question-circle text-6xl mb-6 opacity-90"></i>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Still Have Questions?</h2>
+                    <p class="text-lg mb-8 opacity-90">Our friendly team is here to help you plan your perfect visit to
+                        Marjani Mall</p>
+                    <div class="flex flex-wrap justify-center gap-4">
+                        <a href="#"
+                            class="bg-white text-primary px-8 py-4 rounded-xl font-bold hover:shadow-xl transition-all duration-300 flex items-center gap-2">
+                            <i class="fas fa-phone"></i>
+                            <span>Call Us</span>
+                        </a>
+                        <a href="#"
+                            class="bg-white/20 backdrop-blur-sm text-primary border-2 border-white px-8 py-4 rounded-xl font-bold hover:bg-white/30 transition-all duration-300 flex items-center gap-2">
+                            <i class="fas fa-envelope"></i>
+                            <span>Email Us</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="footer" class="flex flex-col lg:flex-row">
+        </footer>
+
+    </main>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="./main.js" type="module"></script>
+
+</body>
+
+</html>
