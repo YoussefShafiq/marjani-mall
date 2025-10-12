@@ -114,7 +114,7 @@ document.getElementById('navbar-modal').innerHTML = `
                 <button
                     class="accordion-btn flex justify-between items-center w-full p-5 text-left font-medium text-gray-700 transition-colors duration-200">
                     <a href="faqs.html" class="flex items-center text-white capitalize">
-                        faqs
+                        plan your visit
                     </a>
                     <!-- <i class="fas fa-chevron-down text-gray-400 transition-transform duration-300"></i> -->
                 </button>
@@ -198,7 +198,7 @@ document.getElementById('navbar-modal').innerHTML = `
 
 document.getElementById('navbar').innerHTML = `
 <div class="h-full lg:ps-10 ps-1 flex items-center gap-3">
-    <img src="./src/assets/logo.png" alt="logo" title="logo" class="h-full p-3">
+    <a href='./index.html' class='h-full'><img src="./src/assets/logo.png" alt="logo" title="logo" class="h-full p-3"></a>
     <a href='./index.html' class="uppercase text-primary font-bold text-xl hidden lg:block">marjani mall</a>
 </div>
 <div class="flex items-center gap-2 md:gap-4">
