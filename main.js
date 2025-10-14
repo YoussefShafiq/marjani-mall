@@ -6,7 +6,7 @@ tailwind.config = {
             colors: {
                 primary: '#956e46',
                 base: '#fffdfc',
-                dark: '#201c25',
+                dark: '#11100eff',
             },
         },
     },
@@ -16,7 +16,7 @@ tailwind.config = {
 document.getElementById('navbar-modal').innerHTML = `
 <div class="container flex flex-col lg:flex-row gap-10">
     <button id="close-navbar-modal-btn"
-        class="bg-[#956e46] fixed top-4 right-4 text-white p-5 lg:h-20 h-14 rounded-lg aspect-square flex items-center justify-center hidden">
+        class="bg-primary fixed top-4 right-4 text-white p-5 lg:h-20 h-14 rounded-lg aspect-square flex items-center justify-center hidden">
         <i class="fa-solid fa-xmark text-lg md:text-xl lg:text-2xl"></i>
     </button>
     <!-- accordion -->
@@ -160,7 +160,7 @@ document.getElementById('navbar-modal').innerHTML = `
             <div class=" flex">
                 <div class="h-20 flex items-center gap-3">
                     <img src="./src/assets/logo.png" alt="logo" title="logo" class="h-full p-3">
-                    <h1 class="uppercase text-[#956e46] font-bold text-xl">marjani mall</h1>
+                    <h1 class="uppercase text-primary font-bold text-xl">marjani mall</h1>
                 </div>
             </div>
             <div class="space-y-3">
@@ -215,7 +215,7 @@ document.getElementById('navbar').innerHTML = `
             <i class="fa-solid fa-magnifying-glass text-lg md:text-xl lg:text-2xl"></i>
         </div>
         <button id="navbar-modal-btn"
-            class="bg-[#956e46] text-white p-5 h-20 aspect-square flex items-center justify-center">
+            class="bg-primary text-white p-5 h-20 aspect-square flex items-center justify-center">
             <i class="fa-solid fa-bars text-lg md:text-xl lg:text-2xl"></i>
         </button>
     </div>
@@ -223,12 +223,12 @@ document.getElementById('navbar').innerHTML = `
 `
 
 document.getElementById('footer').innerHTML = `
-<div class="lg:w-1/2 bg-[#201c25] lg:py-32 p-8 py-10 text-white">
+<div class="lg:w-1/2 bg-dark lg:py-32 p-8 py-10 text-white">
     <div class="lg:max-w-xl m-auto space-y-10">
         <div class="flex">
             <div class="h-20 flex items-center gap-3">
                 <img src="./src/assets/logo.png" alt="logo" title="logo" class="h-full p-3">
-                <h1 class="uppercase text-[#956e46] font-bold text-xl">marjani mall</h1>
+                <h1 class="uppercase text-primary font-bold text-xl">marjani mall</h1>
             </div>
         </div>
         <div class="space-y-3">
@@ -261,13 +261,13 @@ document.getElementById('footer').innerHTML = `
         </div>
     </div>
 </div>
-<div class="w-full lg:w-1/2 flex justify-start items-center bg-[#956e46] text-white p-8 py-10 ">
+<div class="w-full lg:w-1/2 flex justify-start items-center bg-primary text-white p-8 py-10 ">
     <div
         class="space-y-8 lg:max-w-xl w-full flex flex-col items-start lg:ps-32 ps-7 relative text-white before:content-[''] before:absolute lg:before:w-28 before:w-14 before:h-2 before:bg-[#fff] before:top-8 before:-left-10 before:z-10">
         <h2 class="font-bold lg:text-6xl text-4xl capitalize">Have an idea in your mind?</h2>
         <p class="text-lg">Lorem ipsum dolor sit amet, consetetur sadipscing elit </p>
         <button
-            class=" text-[#956e46] bg-white hover:bg-black font-semibold py-3 px-8 transition duration-300 uppercase w-max">
+            class=" text-primary bg-white hover:bg-black font-semibold py-3 px-8 transition duration-300 uppercase w-max">
             drop us mail
         </button>
     </div>
